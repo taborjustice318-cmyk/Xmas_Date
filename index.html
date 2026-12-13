@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mr. Justice & Ms. Janet ❤️</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #650000, #160000);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 550px;
+    margin: 30px auto;
+    background: #fff;
+    color: #333;
+    padding: 30px 22px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.2);
+}
+
+h1 {
+    color: #b30000;
+}
+
+h2 {
+    color: #8b0000;
+}
+
+.heart {
+    font-size: 45px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.subtitle {
+    color: #777;
+    line-height: 1.6;
+}
+
+.question {
+    text-align: left;
+    margin-top: 25px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    color: #650000;
+}
+
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fff;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 10px;
+    background: #a00000;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #650000;
+}
+
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff0f0;
+    border-radius: 12px;
+    text-align: left;
+}
+
+footer {
+    margin-top: 25px;
+    color: #aaa;
+    font-size: 13px;
+}
+
+.photos {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.photos img {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+  object-position: top; /* Keeps both of your heads centered */
+  border-radius: 50%;    /* Makes them circles (use 15px for rounded squares) */
+  border: 3px solid #d9534f; /* Matches your red text theme */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.photos img.my-photo {
+  object-position: center 65%; /* Keeps your head centered */
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="heart">❤️</div>
+<div class="photos">
+    <img src="Justice.jpeg" alt="Mr. Justice" class="my-photo" height="200px" width="200px">
+    <img src="Janet.jpeg" alt="Ms. Janet" height="200px" width="200px">
+</div>
+
+<h1>MR. JUSTICE</h1>
+
+<h2>&</h2>
+
+<h1>MS. Janet</h1>
+
+
+<h2>🎄 OUR CHRISTMAS DATE 🎄</h2>
+
+<p class="subtitle">
+Dear Ms. Janet,
+
+I would love to make this Christmas special
+by spending some beautiful moments with you.
+
+With your presence, I know it will be a Christmas to remember. 🎁
+I don't want to regret loving you without making this Christmas special for us.
+I don't want to make any plans without knowing your preferences first.
+
+
+
+But before we make our plans,
+I would love to know your preferences.
+
+Kindly complete this little Christmas date form.
+Your happiness matters to me. ❤️
+</p>
+
+<p><strong>We have not really spent much time together, but I would love to change that this Christmas!</strong></p>
+
+<form id="dateForm">
+
+<div class="question">
+<label>1. What's your preferred dressing code? 👗</label>
+
+<select id="dress" required>
+<option value="">Choose your style</option>
+<option>Casual Outfit</option>
+<option>Classy / Elegant Outfit</option>
+<option>Corporate Outfit</option>
+<option>Matching Couple Outfits</option>
+<option>Surprise Me!</option>
+</select>
+</div>
+
+
+<div class="question">
+<label>2. What would you love to eat? 🍽️</label>
+
+<select id="food" required>
+<option value="">Choose your favourite</option>
+<option>Jollof Rice and Chicken</option>
+<option>Fried Rice and Chicken</option>
+<option>Pizza</option>
+<option>Banku and Tilapia</option>
+<option>Fufu and Light Soup</option>
+<option>Surprise Me!</option>
+</select>
+</div>
+
+
+<div class="question">
+<label>3. What would you love to drink? 🥂</label>
+
+<select id="drink" required>
+<option value="">Choose your beverage</option>
+<option>Fruit Juice</option>
+<option>Coca-Cola</option>
+<option>cocktail</option>
+<option>Wine</option>
+<option>Anything You Choose</option>
+</select>
+</div>
+
+
+<div class="question">
+<label>4. Where would you love us to go? 📍</label>
+
+<select id="location" required>
+<option value="">Choose a location</option>
+<option>Hideout Restaurant</option>
+<option>My House</option>
+<option>Nbiibdo Guesthouse</option>
+<option>Romantic Outdoor Dinner</option>
+<option>Surprise Location</option>
+</select>
+</div>
+
+
+<div class="question">
+<label>
+5. Would you love to spend the night together? 🌙❤️
+</label>
+
+<select id="night" required>
+<option value="">Choose your answer</option>
+<option>Yes ❤️</option>
+<option>No 😊</option>
+<option>Let's Decide Together</option>
+</select>
+</div>
+
+
+<div class="question">
+    <label>6. What Sex position do you prefer during intimate moments? 💌</label>
+    <select id="sexPosition" required>
+        <option value="">Choose your preference</option>
+        <option>Missionary😘</option>
+        <option>Doggy Style❤️</option>
+        <option>Cowgirl😍</option>
+        <option>Reverse Cowgirl😊</option>
+        <option>69👌</option>
+        <option>Surprise Me!😒</option>
+    </select>
+</div>
+
+
+
+
+
+<button type="submit">
+SUBMIT MY CHRISTMAS DATE ❤️
+</button>
+
+</form>
+
+
+<div class="result" id="result">
+
+<h2>🎄 DATE RESPONSE RECEIVED! ❤️</h2>
+
+<p id="summary"></p>
+
+<h3>Thank you, Ms. Janet! 🥰</h3>
+
+<p>
+With love,<br>
+<strong>Mr. Justice ❤️</strong>
+</p>
+
+<button onclick="sendWhatsApp()">
+SEND RESPONSE TO JUSTICE 💌
+</button>
+
+</div>
+
+<footer>
+Made with ❤️ by Mr. Justice <br>
+Christmas 2026
+</footer>
+
+</div>
+
+
+<script>
+
+let response = {};
+
+document.getElementById("dateForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    response = {
+        dress: document.getElementById("dress").value,
+        food: document.getElementById("food").value,
+        drink: document.getElementById("drink").value,
+        location: document.getElementById("location").value,
+        night: document.getElementById("night").value,
+        sexPosition: document.getElementById("sexPosition").value
+    };
+
+    document.getElementById("summary").innerHTML =
+
+    "Dressing Code: " + response.dress + "<br><br>" +
+
+    "Food: " + response.food + "<br><br>" +
+
+    "Beverage: " + response.drink + "<br><br>" +
+
+    "Location: " + response.location + "<br><br>" +
+
+    "Spending the Night: " + response.night + "<br><br>" +
+
+    "Preferred Sex Position: " + response.sexPosition;
+
+    document.getElementById("result").style.display = "block";
+
+    document.getElementById("result")
+    .scrollIntoView({behavior: "smooth"});
+
+});
+
+
+function sendWhatsApp() {
+
+    let message =
+    "🎄 CHRISTMAS DATE RESPONSE 🎄\n\n" +
+
+    "From: Ms. Janet ❤️\n" +
+
+    "To: Mr. Justice\n\n" +
+
+    "Dressing: " + response.dress + "\n" +
+
+    "Food: " + response.food + "\n" +
+
+    "Beverage: " + response.drink + "\n" +
+
+    "Location: " + response.location + "\n" +
+
+    "Spend the Night: " + response.night + "\n\n" +
+
+    "Merry Christmas! ❤️";
+
+    let phone = "233557323036";
+
+    window.open(
+        "https://wa.me/" + phone +
+        "?text=" + encodeURIComponent(message),
+        "_blank"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
